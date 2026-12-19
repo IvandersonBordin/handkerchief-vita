@@ -7,7 +7,7 @@
 <p align="center">
   <a href="../../releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/IvandersonBordin/handkerchief-vita?include_prereleases&label=download&color=6a5acd"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-PS%20Vita-003791">
-  <img alt="Status" src="https://img.shields.io/badge/status-beta-orange">
+  <img alt="Status" src="https://img.shields.io/badge/status-playable%20start%20to%20finish-brightgreen">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue"></a>
 </p>
 
@@ -18,7 +18,7 @@
 </p>
 
 > [!NOTE]
-> **Public beta.** The whole game runs from start to finish, but it has not been played on every console setup yet. If something goes wrong, please [report it](#-reporting-bugs) (English or Portuguese). Every report helps.
+> **Version 1.0.** The whole game runs from start to finish. If something goes wrong on your console, please [report it](#-reporting-bugs) (English or Portuguese). Every report helps.
 
 <p align="center"><img src="docs/media/gameplay.gif" alt="Title screen and the first stage running on the port" width="480"></p>
 
